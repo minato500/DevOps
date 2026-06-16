@@ -71,5 +71,5 @@ cd /opt/sonarqube-x.x/bin/linux-x86-64
 ## Usecase  
 People who want to setup SonarQube and would like to integrate with Jenkins 
 
-![Connect SonarQube with the Database](sonarqube_with_database.md)
-![Connect SonarQube with jenkins](sonarqube_with_jenkins.md)
+[Connect SonarQube with the Database](sonarqube_with_database.md)
+[Connect SonarQube with jenkins](sonarqube_with_jenkins.md)
